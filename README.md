@@ -158,7 +158,3 @@ Parameters:
 - Email verification tokens expire after 200 seconds (configurable in `TokenService.java`).
 - The current email sender configuration uses JavaMailSender. There's commented code for Mailtrap API integration as an alternative.
 
-
-## Contact
-
-[Add your contact information here]
